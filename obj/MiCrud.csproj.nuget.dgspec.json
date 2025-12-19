@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "c:\\git\\crud\\MiCrud\\MiCrud.csproj": {}
+    "C:\\Git\\crud\\MiCrud.csproj": {}
   },
   "projects": {
-    "c:\\git\\crud\\MiCrud\\MiCrud.csproj": {
+    "C:\\Git\\crud\\MiCrud.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\git\\crud\\MiCrud\\MiCrud.csproj",
+        "projectUniqueName": "C:\\Git\\crud\\MiCrud.csproj",
         "projectName": "MiCrud",
-        "projectPath": "c:\\git\\crud\\MiCrud\\MiCrud.csproj",
-        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "c:\\git\\crud\\MiCrud\\obj\\",
+        "projectPath": "C:\\Git\\crud\\MiCrud.csproj",
+        "packagesPath": "C:\\Users\\luisa.ramos\\.nuget\\packages\\",
+        "outputPath": "C:\\Git\\crud\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\luisa.ramos\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
